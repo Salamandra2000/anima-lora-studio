@@ -1,0 +1,11 @@
+# Nunca enviar para o GitHub: modelos (pesados), projetos, ambiente e chaves
+models/
+projects/
+venv/
+sd-scripts/
+settings.json
+run_token.bat
+*.safetensors
+*.egg-info/
+__pycache__/
+.pytest_cache/
